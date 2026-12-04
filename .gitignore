@@ -1,0 +1,18 @@
+# Local project notes and benchmark artwork sources
+/AGENTS.md
+/CODEX_START.md
+/docs/assets/fits-mcp-benchmark.key
+/docs/assets/fits-mcp-benchmark.pdf
+/docs/assets/svg-notes.txt
+
+# Python environments, caches, and build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+/build/
+/dist/
+*.egg-info/
+
+# macOS metadata
+.DS_Store
