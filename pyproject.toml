@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "fits-mcp"
 version = "0.1.0"
 description = "Scientific FITS inspection and context acquisition via MCP"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["astropy", "numpy", "mcp>=1.12,<2", "pydantic>=2", "toon-format>=1.2,<2"]
 
